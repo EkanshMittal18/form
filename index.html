@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form Project</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Navigation using Flexbox -->
+    <nav class="navbar">
+        <h2>Hello,This Is Ekansh</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content using CSS Grid -->
+    <div class="container">
+
+        <!-- Contact Form -->
+        <form id="contactForm">
+            <h2>Contact Us</h2>
+
+            <label>Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <small id="nameError" class="error"></small>
+
+            <label>Email:</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label>Message:</label>
+            <textarea id="message" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <!-- Extra Content -->
+        <div class="info-box">
+            <h3>Why Contact Us?</h3>
+            <p> we can try to solve your issue which you face on our website , <br> Feel free to ask anything! We reply within 24 hours.</p>
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
